@@ -1,0 +1,21 @@
+# Build-Artefakte
+build/
+managed_components/
+*.o
+*.a
+
+# ESP-IDF spezifisch
+sdkconfig
+sdkconfig.old
+dependencies.lock
+*.map 
+*.bin
+*.elf
+
+# IDE
+.vscode/
+.idea/
+
+# Python
+*.pyc
+__pycache__/
